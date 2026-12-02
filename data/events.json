@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-01T11:36:59Z",
-  "count": 419,
+  "updated": "2026-12-02T09:27:42Z",
+  "count": 421,
   "events": [
-    {
-      "id": "0sqqnkhu95r453pbjtppelfe3r",
-      "title": "Homecoming Sweet Tea Outreach",
-      "category": "outreach",
-      "start": "2026-10-02T10:00:00-05:00",
-      "end": "2026-10-02T12:00:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MHNxcW5raHU5NXI0NTNwYmp0cHBlbGZlM3IgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
-    {
-      "id": "le8g77qo8jrnpcrjc6oj1o7nhc",
-      "title": "Young at Heart",
-      "category": "other",
-      "start": "2026-10-02T10:00:00-05:00",
-      "end": "2026-10-02T12:00:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=bGU4Zzc3cW84anJucGNyamM2b2oxbzduaGMgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
     {
       "id": "6cibutcimhpemolngbdtu9ds44",
       "title": "Reserved-Old Fellowship Fall",
@@ -4191,6 +4171,46 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzExMjhUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1l2opn8ojekaqg8atadp4h3hbm_20271202T000000Z",
+      "title": "CBCY MidWeek at the HitPit",
+      "category": "other",
+      "start": "2027-12-01T18:00:00-06:00",
+      "end": "2027-12-01T19:30:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MWwyb3BuOG9qZWthcWc4YXRhZHA0aDNoYm1fMjAyNzEyMDJUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "4dcder8qqou8sji2jcl8cnj9k8_20271202T000000Z",
+      "title": "Kids Night",
+      "category": "youth",
+      "start": "2027-12-01T18:00:00-06:00",
+      "end": "2027-12-01T19:30:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=NGRjZGVyOHFxb3U4c2ppMmpjbDhjbmo5azhfMjAyNzEyMDJUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "jnrcf45av0rav0le5mdur0tg6h_20271202T003000Z",
+      "title": "Wednesday Night Church",
+      "category": "other",
+      "start": "2027-12-01T18:30:00-06:00",
+      "end": "2027-12-01T19:30:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEyMDJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271202T013000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-12-01T19:30:00-06:00",
+      "end": "2027-12-01T20:30:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEyMDJUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     }
   ]
 }
