@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-02T09:27:42Z",
-  "count": 421,
+  "updated": "2026-12-03T11:58:18Z",
+  "count": 423,
   "events": [
-    {
-      "id": "6cibutcimhpemolngbdtu9ds44",
-      "title": "Reserved-Old Fellowship Fall",
-      "category": "outreach",
-      "start": "2026-10-03T08:00:00-05:00",
-      "end": "2026-10-03T15:00:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=NmNpYnV0Y2ltaHBlbW9sbmdiZHR1OWRzNDQgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
     {
       "id": "0123l2p2ro419f4s48bfb53dtq",
       "title": "Cooperative Program Day",
@@ -1173,6 +1163,16 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=NmkxazZhdDB2MHZjczV1aDRiZ2c5MXNqczUgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
+      "id": "16l51k0ddncdenv3j254j1j3ko",
+      "title": "Reserved/OFH/FLC",
+      "category": "outreach",
+      "start": "2026-12-26T00:00:00",
+      "end": "2026-12-27T00:00:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MTZsNTFrMGRkbmNkZW52M2oyNTRqMWoza28gMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
+    },
+    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20261227T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1241,6 +1241,16 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAxMDNUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "00q1vpho8hdfm7kf752trh46a4",
+      "title": "Deacons Meeting",
+      "category": "other",
+      "start": "2027-01-03T11:00:00-06:00",
+      "end": "2027-01-03T12:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MDBxMXZwaG84aGRmbTdrZjc1MnRyaDQ2YTQgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270107T000000Z",
@@ -2091,6 +2101,16 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA0MDRUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "5453l4gemc5hl2ab0qd8iarnou",
+      "title": "Deacons Meeting-11am",
+      "category": "other",
+      "start": "2027-04-04T11:00:00-05:00",
+      "end": "2027-04-04T12:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=NTQ1M2w0Z2VtYzVobDJhYjBxZDhpYXJub3UgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270407T230000Z",
