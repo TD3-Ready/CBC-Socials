@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T13:51:07Z",
-  "count": 419,
+  "updated": "2026-12-05T21:47:47Z",
+  "count": 421,
   "events": [
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20261007T230000Z",
@@ -4191,6 +4191,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEyMDJUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "7k9kk07hhn1kieuhp4q2be1129_20271205T150000Z",
+      "title": "Sunday School",
+      "category": "worship",
+      "start": "2027-12-05T09:00:00-06:00",
+      "end": "2027-12-05T09:45:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=N2s5a2swN2hobjFraWV1aHA0cTJiZTExMjlfMjAyNzEyMDVUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "3fqc1k7affk2e18hcl41gshem3_20271205T160000Z",
+      "title": "Morning Worship",
+      "category": "worship",
+      "start": "2027-12-05T10:00:00-06:00",
+      "end": "2027-12-05T11:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEyMDVUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     }
   ]
 }
