@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:44:18Z",
+  "updated": "2026-12-11T03:55:17Z",
   "count": 419,
   "events": [
     {
@@ -11,26 +11,6 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=MzN0cmxpMXJyOTZhMHZkMDg3YWVpcjZwZmUgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
-    {
-      "id": "7k9kk07hhn1kieuhp4q2be1129_20261011T140000Z",
-      "title": "Sunday School",
-      "category": "worship",
-      "start": "2026-10-11T09:00:00-05:00",
-      "end": "2026-10-11T09:45:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=N2s5a2swN2hobjFraWV1aHA0cTJiZTExMjlfMjAyNjEwMTFUMTQwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
-      "id": "3fqc1k7affk2e18hcl41gshem3_20261011T150000Z",
-      "title": "Morning Worship",
-      "category": "worship",
-      "start": "2026-10-11T10:00:00-05:00",
-      "end": "2026-10-11T11:00:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNjEwMTFUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "5vtjqbumf9trk2qj1o99ek5128",
@@ -1026,8 +1006,8 @@
       "id": "2qs9llq9cl2tvbjcq65h4d8m2t",
       "title": "Reserved/OFH & FLC KITCHENS",
       "category": "outreach",
-      "start": "2026-12-22T00:00:00",
-      "end": "2026-12-24T00:00:00",
+      "start": "2026-12-21T00:00:00",
+      "end": "2026-12-23T00:00:00",
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=MnFzOWxscTljbDJ0dmJqY3E2NWg0ZDhtMnQgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
@@ -1041,6 +1021,16 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=NmVmaHJuOGpyNG5xcDVrZDY4YWQ4N3Jydm0gMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
+    },
+    {
+      "id": "4i51ne1nbe851qouic64ki7ko8",
+      "title": "NO SERVICES",
+      "category": "worship",
+      "start": "2026-12-23T00:00:00",
+      "end": "2026-12-24T00:00:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=NGk1MW5lMW5iZTg1MXFvdWljNjRraTdrbzggMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
       "id": "7vtan832b0ebrrbf3v763104lq",
@@ -1101,6 +1091,16 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=cTA3MzRuODI4bTU5Ym5zaW45YmppcGM3OGMgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
+    },
+    {
+      "id": "3hunsk5stmh9bobluske6vf3v0",
+      "title": "NO SERVICES",
+      "category": "worship",
+      "start": "2026-12-30T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=M2h1bnNrNXN0bWg5Ym9ibHVza2U2dmYzdjAgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
       "id": "3jmvdi10g08k51g8hugu03jsm1",
