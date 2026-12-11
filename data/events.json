@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-11T03:55:17Z",
-  "count": 419,
+  "updated": "2026-12-11T20:35:43Z",
+  "count": 418,
   "events": [
-    {
-      "id": "33trli1rr96a0vd087aeir6pfe",
-      "title": "FLC/Reserved",
-      "category": "outreach",
-      "start": "2026-10-11T00:00:00",
-      "end": "2026-10-12T00:00:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MzN0cmxpMXJyOTZhMHZkMDg3YWVpcjZwZmUgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
     {
       "id": "5vtjqbumf9trk2qj1o99ek5128",
       "title": "Holiday/Office Closed",
