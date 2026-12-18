@@ -7,7 +7,7 @@ fun prop(name: String): String = (project.findProperty(name) as String?)?.trim()
 
 android {
     namespace = "org.cinemabaptist.kiosk"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "org.cinemabaptist.kiosk"
