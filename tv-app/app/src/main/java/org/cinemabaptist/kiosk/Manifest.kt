@@ -38,7 +38,7 @@ data class Manifest(
         val DEFAULT = Manifest(
             version = "built-in",
             streamUrl = "http://192.168.8.164:8090/cbc.ts",
-            zone = ZoneId.systemDefault(),
+            zone = ZoneId.of("America/Chicago"), // church time (Alabama)
             signageMillis = 25_000,
             announcementMillis = 6_500,
             refreshSeconds = 120,

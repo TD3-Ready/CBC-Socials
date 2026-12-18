@@ -10,8 +10,8 @@ export function defaultData() {
   return {
     settings: {
       streamUrl: 'http://192.168.8.164:8090/cbc.ts',
-      // Empty = use the TV's own time zone setting.
-      timezone: '',
+      // Church is in Alabama. Empty would mean "use each TV's own setting".
+      timezone: 'America/Chicago',
       signageSeconds: 25,
       announcementSeconds: 6.5,
       refreshSeconds: 120,
