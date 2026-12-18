@@ -1,0 +1,39 @@
+name: TV kiosk
+
+on:
+  push:
+    paths: ["tv-app/**", "kiosk-server/**", ".github/workflows/tv-kiosk.yml"]
+  pull_request:
+    paths: ["tv-app/**", "kiosk-server/**"]
+  workflow_dispatch: {}
+
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: kiosk-server } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: kiosk-server/package-lock.json }
+      - run: npm ci
+      - run: npm test
+
+  apk:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: tv-app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Unit tests
+        run: ./gradlew --no-daemon testDebugUnitTest
+      - name: Build APK
+        # Set the repository variable KIOSK_SERVER_URL (Settings > Secrets and variables > Actions > Variables)
+        # to bake the Fly address into the app. The kiosk key is set per TV by provision.sh.
+        run: ./gradlew --no-daemon assembleRelease -PkioskServerUrl="${{ vars.KIOSK_SERVER_URL }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cbc-kiosk-apk
+          path: tv-app/app/build/outputs/apk/release/*.apk
+          retention-days: 30

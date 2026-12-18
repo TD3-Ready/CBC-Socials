@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp" android:height="180dp"
+    android:viewportWidth="320" android:viewportHeight="180">
+    <!-- simple cross mark -->
+    <path android:fillColor="#F2B134" android:pathData="M154,40h12v30h22v12h-22v58h-12v-58h-22v-12h22z" />
+</vector>

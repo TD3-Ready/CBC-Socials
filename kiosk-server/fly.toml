@@ -1,0 +1,32 @@
+# Fly.io config for the CBC TV kiosk admin + content feed.
+# First deploy:  see kiosk-server/README.md
+app = "cbc-kiosk"            # change if this name is taken on Fly
+primary_region = "atl"       # pick the region closest to the church
+
+[build]
+
+[env]
+  DATA_DIR = "/data"
+  PORT = "8080"
+
+[[mounts]]
+  source = "cbc_kiosk_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    grace_period = "10s"
+    interval = "30s"
+    method = "GET"
+    path = "/healthz"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

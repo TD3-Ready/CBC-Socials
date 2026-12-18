@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CBC TV Kiosk · Admin</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- Login -->
+  <main id="login" class="login" hidden>
+    <form id="login-form" class="card login-card">
+      <h1>CBC TV Kiosk</h1>
+      <p class="muted">Sign in to manage what the hallway TVs show.</p>
+      <label>Password <input type="password" name="password" autocomplete="current-password" required autofocus></label>
+      <button type="submit">Sign in</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </main>
+
+  <!-- App -->
+  <div id="app" hidden>
+    <header class="topbar">
+      <div class="brand">CBC TV Kiosk</div>
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="announcements" aria-selected="true">Announcements</button>
+        <button role="tab" data-tab="signage">Signage</button>
+        <button role="tab" data-tab="schedule">Schedule &amp; stream</button>
+        <button role="tab" data-tab="tvs">TVs</button>
+      </nav>
+      <button id="logout" class="ghost">Sign out</button>
+    </header>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Announcements -->
+    <section id="tab-announcements" class="tab">
+      <div class="section-head">
+        <div>
+          <h2>Announcements</h2>
+          <p class="muted">Finished 1920×1080 slides (JPG, PNG or WebP). They play in this order after the signage. Turn one off to keep it without showing it.</p>
+        </div>
+        <label class="button">
+          Upload slides
+          <input id="ann-upload" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+        </label>
+      </div>
+      <div id="ann-drop" class="dropzone">Drop slides here</div>
+      <ol id="ann-list" class="ann-list"></ol>
+      <p id="ann-empty" class="muted empty">No announcements yet. Upload this week's slides above.</p>
+    </section>
+
+    <!-- Signage -->
+    <section id="tab-signage" class="tab" hidden>
+      <div class="section-head">
+        <div>
+          <h2>Signage</h2>
+          <p class="muted">The directions screen. Upload your designed background (the template), then edit the words on top of it.</p>
+        </div>
+      </div>
+      <div class="signage-grid">
+        <form id="signage-form" class="card">
+          <fieldset>
+            <legend>Template background</legend>
+            <div class="row">
+              <label class="button secondary">
+                Upload template
+                <input id="bg-upload" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+              </label>
+              <button type="button" id="bg-remove" class="ghost">Remove</button>
+            </div>
+          </fieldset>
+          <label>Title <input name="title" maxlength="120"></label>
+          <label>Subtitle <input name="subtitle" maxlength="120"></label>
+          <fieldset>
+            <legend>Rooms</legend>
+            <div id="items"></div>
+            <button type="button" id="add-item" class="secondary">+ Add room</button>
+          </fieldset>
+          <fieldset class="row">
+            <label>Text color <input type="color" name="textColor"></label>
+            <label>Accent color <input type="color" name="accentColor"></label>
+            <label class="grow">Panel darkness <input type="range" name="panelOpacity" min="0" max="1" step="0.05"></label>
+          </fieldset>
+          <button type="submit">Save signage</button>
+        </form>
+        <div>
+          <div class="muted small">Preview (what the TVs show)</div>
+          <div id="preview" class="tv-preview">
+            <div class="sg-panel">
+              <div class="sg-subtitle"></div>
+              <div class="sg-title"></div>
+              <div class="sg-items"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section id="tab-schedule" class="tab" hidden>
+      <div class="section-head">
+        <div>
+          <h2>Schedule &amp; stream</h2>
+          <p class="muted">Outside these windows the TVs rotate signage and announcements. Inside them they show the live service.</p>
+        </div>
+      </div>
+      <form id="settings-form" class="card narrow">
+        <fieldset>
+          <legend>Live stream windows</legend>
+          <div id="windows"></div>
+          <button type="button" id="add-window" class="secondary">+ Add window</button>
+        </fieldset>
+        <label>Stream address (local network)
+          <input name="streamUrl" required>
+        </label>
+        <div class="row">
+          <label>Signage seconds <input type="number" name="signageSeconds" min="3" max="600" step="1"></label>
+          <label>Seconds per announcement <input type="number" name="announcementSeconds" min="2" max="120" step="0.5"></label>
+        </div>
+        <div class="row">
+          <label>Time zone <input name="timezone" placeholder="Use the TV's setting" list="tz-list"></label>
+          <label>TVs check for changes every (seconds) <input type="number" name="refreshSeconds" min="30" max="3600" step="1"></label>
+        </div>
+        <datalist id="tz-list">
+          <option value="America/New_York"><option value="America/Chicago"><option value="America/Denver">
+          <option value="America/Phoenix"><option value="America/Los_Angeles">
+        </datalist>
+        <button type="submit">Save</button>
+      </form>
+    </section>
+
+    <!-- TVs -->
+    <section id="tab-tvs" class="tab" hidden>
+      <div class="section-head">
+        <div>
+          <h2>TVs</h2>
+          <p class="muted">Each TV checks in here. "Signage only" keeps that TV on signage during the service.</p>
+        </div>
+        <button id="refresh-tvs" class="secondary">Refresh</button>
+      </div>
+      <table class="tv-table">
+        <thead><tr><th>Name</th><th>Showing</th><th>Last seen</th><th>Up to date</th><th>Signage only</th><th></th></tr></thead>
+        <tbody id="tv-rows"></tbody>
+      </table>
+      <p id="tv-empty" class="muted empty">No TVs have checked in yet.</p>
+    </section>
+  </div>
+
+  <template id="item-row">
+    <div class="item-row">
+      <input class="item-label" placeholder="Men's Sunday School" maxlength="80">
+      <input class="item-location" placeholder="2nd Floor, Room 204" maxlength="80">
+      <button type="button" class="ghost icon up" title="Move up">↑</button>
+      <button type="button" class="ghost icon down" title="Move down">↓</button>
+      <button type="button" class="ghost icon remove" title="Remove">✕</button>
+    </div>
+  </template>
+
+  <template id="window-row">
+    <div class="window-row">
+      <div class="days"></div>
+      <label>From <input type="time" class="start" required></label>
+      <label>To <input type="time" class="end" required></label>
+      <button type="button" class="ghost icon remove" title="Remove">✕</button>
+    </div>
+  </template>
+
+  <script src="admin.js" type="module"></script>
+</body>
+</html>

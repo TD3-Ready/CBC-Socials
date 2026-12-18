@@ -1,0 +1,6 @@
+# One TV per line: IP address, then a name for the admin "TVs" page.
+# Find a TV's IP on the Fire TV: Settings > My Fire TV (or Device & Software) > About > Network.
+# Copy this file to tvs.txt (tvs.txt is git-ignored).
+192.168.8.51  Lobby
+192.168.8.52  Fellowship Hall
+192.168.8.53  Nursery
