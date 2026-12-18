@@ -9,6 +9,7 @@ class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         KioskApp.startService(context)
         val app = KioskApp.get(context)
-        if (app.config.enforceKiosk) KioskApp.launchKiosk(context)
+        if (intent.action == Intent.ACTION_MY_PACKAGE_REPLACED) app.config.clearCrashes() // new version: fresh start
+        if (app.config.enforceKiosk && !app.config.inCrashLoop()) KioskApp.launchKiosk(context)
     }
 }

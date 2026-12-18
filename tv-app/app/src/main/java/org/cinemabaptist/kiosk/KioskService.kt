@@ -62,6 +62,8 @@ class KioskService : Service() {
     private fun bringToFrontIfNeeded() {
         val app = KioskApp.get(this)
         if (!app.config.enforceKiosk || app.config.isPaused()) return
+        // Safety valve: if the app keeps crashing, leave the TV usable instead of looping.
+        if (app.config.inCrashLoop()) return
         if (!power.isInteractive || app.activityVisible) return
         KioskApp.launchKiosk(this)
     }

@@ -19,7 +19,10 @@ class ConfigReceiver : BroadcastReceiver() {
         intent.getStringExtra("kiosk_key")?.let { cfg.kioskKey = it }
         intent.getStringExtra("device_name")?.let { cfg.deviceName = it }
         if (intent.hasExtra("enforce")) cfg.enforceKiosk = intent.getBooleanExtra("enforce", true)
-        if (intent.getBooleanExtra("resume", false)) cfg.pausedUntil = 0
+        if (intent.getBooleanExtra("resume", false)) {
+            cfg.pausedUntil = 0
+            cfg.clearCrashes()
+        }
         Log.i("CBCKiosk", "configured: server=${cfg.serverUrl} name=${cfg.deviceName} enforce=${cfg.enforceKiosk}")
         app.repo.syncNow()
         resultData = "ok device_id=${cfg.deviceId} name=${cfg.deviceName} server=${cfg.serverUrl}"

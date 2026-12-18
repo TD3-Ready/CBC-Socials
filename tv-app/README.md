@@ -57,3 +57,13 @@ Fire TV doesn't let a third-party app replace the home screen, so the app does i
 3. Every 15 s, if the kiosk isn't in front (and no one paused it), the service brings it back.
 
 Background launches need the permission `provision.sh` grants (`appops set … SYSTEM_ALERT_WINDOW allow`). That's why we sideload over ADB instead of using the Appstore for these TVs.
+
+## Safety and undoing it
+
+This is a normal app install. It doesn't root the TV, flash firmware, replace the Fire TV home screen or touch system files. Fire TV's own menus, updates and factory reset all keep working.
+
+- **Crash safety valve:** if the app crashes 3 times within 10 minutes, it stops pulling itself to the front, so a bad build can't trap a TV in a loop. Installing a new version or re-running `provision.sh` re-arms it.
+- **Turn the kiosk off on one TV, keeping the app:**
+  `adb -s <ip>:5555 shell am broadcast -a org.cinemabaptist.kiosk.CONFIGURE -n org.cinemabaptist.kiosk/.ConfigReceiver --ez enforce false`
+- **Remove it completely:** `adb -s <ip>:5555 uninstall org.cinemabaptist.kiosk`, or on the TV press Back 5 times, then **Settings → Applications → Manage Installed Applications → CBC Kiosk → Uninstall**.
+- **Roll-out tip:** install on one TV first and run it through a Sunday before doing the rest.

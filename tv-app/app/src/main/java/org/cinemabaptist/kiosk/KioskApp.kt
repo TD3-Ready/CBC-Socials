@@ -22,6 +22,11 @@ class KioskApp : Application() {
     override fun onCreate() {
         super.onCreate()
         config = KioskConfig(this)
+        val previous = Thread.getDefaultUncaughtExceptionHandler()
+        Thread.setDefaultUncaughtExceptionHandler { t, e ->
+            try { config.recordCrash() } catch (_: Throwable) {}
+            previous?.uncaughtException(t, e)
+        }
         repo = ContentRepository(this, config)
         repo.start(scope) { currentMode }
     }

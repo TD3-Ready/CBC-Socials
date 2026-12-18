@@ -7,6 +7,10 @@ import java.util.UUID
 
 /** Per-TV settings, set once by provision.sh over ADB (or baked into the build). */
 class KioskConfig(context: Context) {
+    private companion object {
+        const val CRASH_WINDOW_MS = 10 * 60 * 1000L
+    }
+
     private val prefs = context.getSharedPreferences("kiosk", Context.MODE_PRIVATE)
 
     var serverUrl: String
@@ -32,6 +36,22 @@ class KioskConfig(context: Context) {
         set(v) = prefs.edit().putLong("paused_until", v).apply()
 
     fun isPaused(now: Long = System.currentTimeMillis()) = now < pausedUntil
+
+    /** Remember a crash. Used so a broken build can never trap a TV in a crash/relaunch loop. */
+    fun recordCrash(now: Long = System.currentTimeMillis()) {
+        val recent = crashTimes().filter { now - it < CRASH_WINDOW_MS } + now
+        // commit(), not apply(): the process is about to die.
+        prefs.edit().putString("crashes", recent.joinToString(",")).commit()
+    }
+
+    /** True after 3 crashes in 10 minutes: the app stops forcing itself to the front. */
+    fun inCrashLoop(now: Long = System.currentTimeMillis()) =
+        crashTimes().count { now - it < CRASH_WINDOW_MS } >= 3
+
+    fun clearCrashes() = prefs.edit().remove("crashes").apply()
+
+    private fun crashTimes(): List<Long> =
+        prefs.getString("crashes", "").orEmpty().split(',').mapNotNull { it.toLongOrNull() }
 
     @SuppressLint("HardwareIds")
     val deviceId: String = run {
