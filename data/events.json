@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T11:13:10Z",
-  "count": 418,
+  "updated": "2026-12-20T16:12:26Z",
+  "count": 473,
   "events": [
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20261021T230000Z",
@@ -913,6 +913,16 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=M2o2Njc4M2QxZ3YwZ2ZycnIwYmR0NnVqaXAgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20261221T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2026-12-20T18:00:00-06:00",
+      "end": "2026-12-20T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNjEyMjFUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "2qs9llq9cl2tvbjcq65h4d8m2t",
       "title": "Reserved/OFH & FLC KITCHENS",
       "category": "outreach",
@@ -993,6 +1003,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNjEyMjdUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20261228T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2026-12-27T18:00:00-06:00",
+      "end": "2026-12-27T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNjEyMjhUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20261228T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2026-12-27T19:15:00-06:00",
+      "end": "2026-12-27T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNjEyMjhUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "q0734n828m59bnsin9bjipc78c",
       "title": "STS Winter Retreat",
       "category": "other",
@@ -1063,6 +1093,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=MDBxMXZwaG84aGRmbTdrZjc1MnRyaDQ2YTQgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270104T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-01-03T18:00:00-06:00",
+      "end": "2027-01-03T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAxMDRUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270104T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-01-03T19:15:00-06:00",
+      "end": "2027-01-03T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAxMDRUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270107T000000Z",
       "title": "CBCY MidWeek at the HitPit",
       "category": "other",
@@ -1083,16 +1133,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAxMDdUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270107T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-01-06T19:30:00-06:00",
-      "end": "2027-01-06T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAxMDdUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270110T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1111,6 +1151,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAxMTBUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270111T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-01-10T18:00:00-06:00",
+      "end": "2027-01-10T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAxMTFUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270111T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-01-10T19:15:00-06:00",
+      "end": "2027-01-10T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAxMTFUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "6bdkuipqr6nnbos86jm9on40ss",
@@ -1153,16 +1213,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAxMTRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270114T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-01-13T19:30:00-06:00",
-      "end": "2027-01-13T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAxMTRUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "6jb71f40jhpagn4m6kvldagjo4",
       "title": "Young at Heart",
       "category": "other",
@@ -1191,6 +1241,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAxMTdUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270118T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-01-17T18:00:00-06:00",
+      "end": "2027-01-17T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAxMThUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270118T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-01-17T19:15:00-06:00",
+      "end": "2027-01-17T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAxMThUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "4nktq7bst2lqai94v9spgnslpt",
@@ -1233,16 +1303,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAxMjFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270121T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-01-20T19:30:00-06:00",
-      "end": "2027-01-20T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAxMjFUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "5tnpfootcv438d9qarugb5mts5",
       "title": "Baptist Men's Day",
       "category": "other",
@@ -1273,6 +1333,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAxMjRUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270125T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-01-24T18:00:00-06:00",
+      "end": "2027-01-24T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAxMjVUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270125T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-01-24T19:15:00-06:00",
+      "end": "2027-01-24T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAxMjVUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270128T000000Z",
       "title": "CBCY MidWeek at the HitPit",
       "category": "other",
@@ -1301,16 +1381,6 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAxMjhUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270128T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-01-27T19:30:00-06:00",
-      "end": "2027-01-27T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAxMjhUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "2qsasp4lakaie027djled27eo0",
@@ -1353,6 +1423,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAxMzFUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270201T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-01-31T18:00:00-06:00",
+      "end": "2027-01-31T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAyMDFUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270201T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-01-31T19:15:00-06:00",
+      "end": "2027-01-31T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAyMDFUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270204T000000Z",
       "title": "CBCY MidWeek at the HitPit",
       "category": "other",
@@ -1381,16 +1471,6 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAyMDRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270204T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-02-03T19:30:00-06:00",
-      "end": "2027-02-03T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAyMDRUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270207T150000Z",
@@ -1423,6 +1503,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=MXRmcjR2YTY5NGs5ajJ0a3NyMnA2N2drb2wgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270208T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-02-07T18:00:00-06:00",
+      "end": "2027-02-07T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAyMDhUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270208T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-02-07T19:15:00-06:00",
+      "end": "2027-02-07T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAyMDhUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270211T000000Z",
       "title": "CBCY MidWeek at the HitPit",
       "category": "other",
@@ -1451,16 +1551,6 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAyMTFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270211T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-02-10T19:30:00-06:00",
-      "end": "2027-02-10T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAyMTFUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "0r00sc0khak83g5le53mijalf2",
@@ -1493,6 +1583,26 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAyMTRUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270215T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-02-14T18:00:00-06:00",
+      "end": "2027-02-14T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAyMTVUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270215T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-02-14T19:15:00-06:00",
+      "end": "2027-02-14T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAyMTVUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270218T000000Z",
       "title": "CBCY MidWeek at the HitPit",
       "category": "other",
@@ -1523,16 +1633,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAyMThUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270218T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-02-17T19:30:00-06:00",
-      "end": "2027-02-17T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAyMThUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270221T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1551,6 +1651,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAyMjFUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270222T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-02-21T18:00:00-06:00",
+      "end": "2027-02-21T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAyMjJUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270222T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-02-21T19:15:00-06:00",
+      "end": "2027-02-21T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAyMjJUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270225T000000Z",
@@ -1583,16 +1703,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAyMjVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270225T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-02-24T19:30:00-06:00",
-      "end": "2027-02-24T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAyMjVUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270228T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1611,6 +1721,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAyMjhUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270301T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-02-28T18:00:00-06:00",
+      "end": "2027-02-28T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAzMDFUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270301T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-02-28T19:15:00-06:00",
+      "end": "2027-02-28T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAzMDFUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270304T000000Z",
@@ -1643,16 +1773,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAzMDRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270304T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-03-03T19:30:00-06:00",
-      "end": "2027-03-03T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAzMDRUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270307T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1671,6 +1791,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAzMDdUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270308T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-03-07T18:00:00-06:00",
+      "end": "2027-03-07T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAzMDhUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270308T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-03-07T19:15:00-06:00",
+      "end": "2027-03-07T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAzMDhUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270311T000000Z",
@@ -1703,16 +1843,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAzMTFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270311T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-03-10T19:30:00-06:00",
-      "end": "2027-03-10T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAzMTFUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270314T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1731,6 +1861,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAzMTRUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270314T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-03-14T18:00:00-05:00",
+      "end": "2027-03-14T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAzMTRUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270315T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-03-14T19:15:00-05:00",
+      "end": "2027-03-14T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAzMTVUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270317T230000Z",
@@ -1763,16 +1913,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAzMTdUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270318T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-03-17T19:30:00-05:00",
-      "end": "2027-03-17T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAzMThUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270321T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1791,6 +1931,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAzMjFUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270321T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-03-21T18:00:00-05:00",
+      "end": "2027-03-21T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAzMjFUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270322T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-03-21T19:15:00-05:00",
+      "end": "2027-03-21T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAzMjJUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270324T230000Z",
@@ -1823,16 +1983,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAzMjRUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270325T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-03-24T19:30:00-05:00",
-      "end": "2027-03-24T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzAzMjVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270328T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1851,6 +2001,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzAzMjhUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270328T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-03-28T18:00:00-05:00",
+      "end": "2027-03-28T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzAzMjhUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270329T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-03-28T19:15:00-05:00",
+      "end": "2027-03-28T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzAzMjlUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270331T230000Z",
@@ -1883,16 +2053,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzAzMzFUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270401T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-03-31T19:30:00-05:00",
-      "end": "2027-03-31T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA0MDFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270404T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1921,6 +2081,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=NTQ1M2w0Z2VtYzVobDJhYjBxZDhpYXJub3UgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270404T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-04-04T18:00:00-05:00",
+      "end": "2027-04-04T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA0MDRUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270405T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-04-04T19:15:00-05:00",
+      "end": "2027-04-04T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA0MDVUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270407T230000Z",
@@ -1953,16 +2133,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA0MDdUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270408T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-04-07T19:30:00-05:00",
-      "end": "2027-04-07T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA0MDhUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270411T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -1981,6 +2151,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA0MTFUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270411T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-04-11T18:00:00-05:00",
+      "end": "2027-04-11T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA0MTFUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270412T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-04-11T19:15:00-05:00",
+      "end": "2027-04-11T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA0MTJUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270414T230000Z",
@@ -2013,16 +2203,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA0MTRUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270415T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-04-14T19:30:00-05:00",
-      "end": "2027-04-14T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA0MTVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270418T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2041,6 +2221,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA0MThUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270418T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-04-18T18:00:00-05:00",
+      "end": "2027-04-18T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA0MThUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270419T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-04-18T19:15:00-05:00",
+      "end": "2027-04-18T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA0MTlUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270421T230000Z",
@@ -2073,16 +2273,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA0MjFUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270422T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-04-21T19:30:00-05:00",
-      "end": "2027-04-21T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA0MjJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270425T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2101,6 +2291,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA0MjVUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270425T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-04-25T18:00:00-05:00",
+      "end": "2027-04-25T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA0MjVUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270426T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-04-25T19:15:00-05:00",
+      "end": "2027-04-25T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA0MjZUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270428T230000Z",
@@ -2133,16 +2343,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA0MjhUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270429T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-04-28T19:30:00-05:00",
-      "end": "2027-04-28T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA0MjlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270502T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2161,6 +2361,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA1MDJUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270502T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-05-02T18:00:00-05:00",
+      "end": "2027-05-02T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA1MDJUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270503T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-05-02T19:15:00-05:00",
+      "end": "2027-05-02T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA1MDNUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270505T230000Z",
@@ -2193,16 +2413,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA1MDVUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270506T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-05-05T19:30:00-05:00",
-      "end": "2027-05-05T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA1MDZUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270509T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2221,6 +2431,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA1MDlUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270509T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-05-09T18:00:00-05:00",
+      "end": "2027-05-09T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA1MDlUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270510T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-05-09T19:15:00-05:00",
+      "end": "2027-05-09T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA1MTBUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270512T230000Z",
@@ -2253,16 +2483,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA1MTJUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270513T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-05-12T19:30:00-05:00",
-      "end": "2027-05-12T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA1MTNUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270516T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2281,6 +2501,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA1MTZUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270516T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-05-16T18:00:00-05:00",
+      "end": "2027-05-16T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA1MTZUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270517T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-05-16T19:15:00-05:00",
+      "end": "2027-05-16T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA1MTdUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270519T230000Z",
@@ -2313,16 +2553,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA1MTlUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270520T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-05-19T19:30:00-05:00",
-      "end": "2027-05-19T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA1MjBUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "22govkufvd76lh8mpitestq5tl",
       "title": "FLC/Reserved",
       "category": "outreach",
@@ -2351,6 +2581,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA1MjNUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270523T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-05-23T18:00:00-05:00",
+      "end": "2027-05-23T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA1MjNUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270524T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-05-23T19:15:00-05:00",
+      "end": "2027-05-23T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA1MjRUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270526T230000Z",
@@ -2383,16 +2633,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA1MjZUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270527T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-05-26T19:30:00-05:00",
-      "end": "2027-05-26T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA1MjdUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "5vef4snk4u8sfbna8l3ju3re18",
       "title": "Lord's Supper",
       "category": "other",
@@ -2421,6 +2661,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA1MzBUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270530T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-05-30T18:00:00-05:00",
+      "end": "2027-05-30T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA1MzBUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270531T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-05-30T19:15:00-05:00",
+      "end": "2027-05-30T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA1MzFUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270602T230000Z",
@@ -2453,16 +2713,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA2MDJUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270603T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-06-02T19:30:00-05:00",
-      "end": "2027-06-02T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA2MDNUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270606T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2481,6 +2731,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA2MDZUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270606T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-06-06T18:00:00-05:00",
+      "end": "2027-06-06T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA2MDZUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270607T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-06-06T19:15:00-05:00",
+      "end": "2027-06-06T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA2MDdUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270609T230000Z",
@@ -2513,16 +2783,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA2MDlUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270610T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-06-09T19:30:00-05:00",
-      "end": "2027-06-09T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA2MTBUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270613T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2541,6 +2801,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA2MTNUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270613T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-06-13T18:00:00-05:00",
+      "end": "2027-06-13T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA2MTNUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270614T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-06-13T19:15:00-05:00",
+      "end": "2027-06-13T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA2MTRUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270616T230000Z",
@@ -2573,16 +2853,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA2MTZUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270617T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-06-16T19:30:00-05:00",
-      "end": "2027-06-16T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA2MTdUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270620T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2601,6 +2871,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA2MjBUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270620T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-06-20T18:00:00-05:00",
+      "end": "2027-06-20T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA2MjBUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270621T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-06-20T19:15:00-05:00",
+      "end": "2027-06-20T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA2MjFUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270623T230000Z",
@@ -2633,16 +2923,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA2MjNUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270624T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-06-23T19:30:00-05:00",
-      "end": "2027-06-23T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA2MjRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270627T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2661,6 +2941,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA2MjdUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270627T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-06-27T18:00:00-05:00",
+      "end": "2027-06-27T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA2MjdUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270628T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-06-27T19:15:00-05:00",
+      "end": "2027-06-27T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA2MjhUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270630T230000Z",
@@ -2693,16 +2993,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA2MzBUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270701T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-06-30T19:30:00-05:00",
-      "end": "2027-06-30T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA3MDFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270704T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2721,6 +3011,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA3MDRUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270704T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-07-04T18:00:00-05:00",
+      "end": "2027-07-04T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA3MDRUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270705T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-07-04T19:15:00-05:00",
+      "end": "2027-07-04T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA3MDVUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270707T230000Z",
@@ -2753,16 +3063,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA3MDdUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270708T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-07-07T19:30:00-05:00",
-      "end": "2027-07-07T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA3MDhUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270711T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2781,6 +3081,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA3MTFUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270711T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-07-11T18:00:00-05:00",
+      "end": "2027-07-11T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA3MTFUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270712T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-07-11T19:15:00-05:00",
+      "end": "2027-07-11T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA3MTJUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270714T230000Z",
@@ -2813,16 +3133,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA3MTRUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270715T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-07-14T19:30:00-05:00",
-      "end": "2027-07-14T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA3MTVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270718T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2841,6 +3151,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA3MThUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270718T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-07-18T18:00:00-05:00",
+      "end": "2027-07-18T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA3MThUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270719T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-07-18T19:15:00-05:00",
+      "end": "2027-07-18T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA3MTlUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270721T230000Z",
@@ -2873,16 +3203,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA3MjFUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270722T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-07-21T19:30:00-05:00",
-      "end": "2027-07-21T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA3MjJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270725T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2901,6 +3221,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA3MjVUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270725T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-07-25T18:00:00-05:00",
+      "end": "2027-07-25T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA3MjVUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270726T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-07-25T19:15:00-05:00",
+      "end": "2027-07-25T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA3MjZUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270728T230000Z",
@@ -2933,16 +3273,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA3MjhUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270729T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-07-28T19:30:00-05:00",
-      "end": "2027-07-28T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA3MjlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270801T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -2961,6 +3291,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA4MDFUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270801T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-08-01T18:00:00-05:00",
+      "end": "2027-08-01T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA4MDFUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270802T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-08-01T19:15:00-05:00",
+      "end": "2027-08-01T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA4MDJUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270804T230000Z",
@@ -2993,16 +3343,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA4MDRUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270805T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-08-04T19:30:00-05:00",
-      "end": "2027-08-04T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA4MDVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270808T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3021,6 +3361,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA4MDhUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270808T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-08-08T18:00:00-05:00",
+      "end": "2027-08-08T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA4MDhUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270809T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-08-08T19:15:00-05:00",
+      "end": "2027-08-08T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA4MDlUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270811T230000Z",
@@ -3053,16 +3413,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA4MTFUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270812T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-08-11T19:30:00-05:00",
-      "end": "2027-08-11T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA4MTJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270815T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3081,6 +3431,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA4MTVUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270815T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-08-15T18:00:00-05:00",
+      "end": "2027-08-15T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA4MTVUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270816T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-08-15T19:15:00-05:00",
+      "end": "2027-08-15T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA4MTZUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270818T230000Z",
@@ -3113,16 +3483,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA4MThUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270819T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-08-18T19:30:00-05:00",
-      "end": "2027-08-18T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA4MTlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270822T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3141,6 +3501,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA4MjJUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270822T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-08-22T18:00:00-05:00",
+      "end": "2027-08-22T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA4MjJUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270823T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-08-22T19:15:00-05:00",
+      "end": "2027-08-22T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA4MjNUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270825T230000Z",
@@ -3173,16 +3553,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA4MjVUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270826T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-08-25T19:30:00-05:00",
-      "end": "2027-08-25T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA4MjZUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "70n0o6see2qave544ljmk4h52e",
       "title": "Lord's Supper",
       "category": "other",
@@ -3211,6 +3581,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA4MjlUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270829T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-08-29T18:00:00-05:00",
+      "end": "2027-08-29T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA4MjlUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270830T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-08-29T19:15:00-05:00",
+      "end": "2027-08-29T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA4MzBUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270901T230000Z",
@@ -3243,16 +3633,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA5MDFUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270902T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-09-01T19:30:00-05:00",
-      "end": "2027-09-01T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA5MDJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270905T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3271,6 +3651,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA5MDVUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270905T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-09-05T18:00:00-05:00",
+      "end": "2027-09-05T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA5MDVUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270906T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-09-05T19:15:00-05:00",
+      "end": "2027-09-05T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA5MDZUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270908T230000Z",
@@ -3303,16 +3703,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA5MDhUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270909T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-09-08T19:30:00-05:00",
-      "end": "2027-09-08T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA5MDlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270912T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3331,6 +3721,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA5MTJUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270912T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-09-12T18:00:00-05:00",
+      "end": "2027-09-12T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA5MTJUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270913T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-09-12T19:15:00-05:00",
+      "end": "2027-09-12T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA5MTNUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270915T230000Z",
@@ -3363,16 +3773,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA5MTVUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270916T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-09-15T19:30:00-05:00",
-      "end": "2027-09-15T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA5MTZUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270919T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3391,6 +3791,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA5MTlUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270919T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-09-19T18:00:00-05:00",
+      "end": "2027-09-19T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA5MTlUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270920T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-09-19T19:15:00-05:00",
+      "end": "2027-09-19T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA5MjBUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270922T230000Z",
@@ -3423,16 +3843,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA5MjJUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270923T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-09-22T19:30:00-05:00",
-      "end": "2027-09-22T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA5MjNUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20270926T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3451,6 +3861,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzA5MjZUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20270926T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-09-26T18:00:00-05:00",
+      "end": "2027-09-26T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzA5MjZUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20270927T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-09-26T19:15:00-05:00",
+      "end": "2027-09-26T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzA5MjdUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20270929T230000Z",
@@ -3483,16 +3913,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzA5MjlUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20270930T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-09-29T19:30:00-05:00",
-      "end": "2027-09-29T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzA5MzBUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271003T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3511,6 +3931,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEwMDNUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271003T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-10-03T18:00:00-05:00",
+      "end": "2027-10-03T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEwMDNUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271004T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-10-03T19:15:00-05:00",
+      "end": "2027-10-03T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEwMDRUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271006T230000Z",
@@ -3543,16 +3983,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEwMDZUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271007T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-10-06T19:30:00-05:00",
-      "end": "2027-10-06T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEwMDdUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271010T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3571,6 +4001,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEwMTBUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271010T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-10-10T18:00:00-05:00",
+      "end": "2027-10-10T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEwMTBUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271011T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-10-10T19:15:00-05:00",
+      "end": "2027-10-10T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEwMTFUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271013T230000Z",
@@ -3603,16 +4053,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEwMTNUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271014T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-10-13T19:30:00-05:00",
-      "end": "2027-10-13T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEwMTRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271017T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3631,6 +4071,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEwMTdUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271017T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-10-17T18:00:00-05:00",
+      "end": "2027-10-17T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEwMTdUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271018T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-10-17T19:15:00-05:00",
+      "end": "2027-10-17T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEwMThUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271020T230000Z",
@@ -3663,16 +4123,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEwMjBUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271021T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-10-20T19:30:00-05:00",
-      "end": "2027-10-20T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEwMjFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271024T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3691,6 +4141,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEwMjRUMTUwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271024T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-10-24T18:00:00-05:00",
+      "end": "2027-10-24T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEwMjRUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271025T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-10-24T19:15:00-05:00",
+      "end": "2027-10-24T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEwMjVUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271027T230000Z",
@@ -3723,16 +4193,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEwMjdUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271028T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-10-27T19:30:00-05:00",
-      "end": "2027-10-27T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEwMjhUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271031T140000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3761,6 +4221,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=NDQzdGliOTVjNjQ5YnI0NWJpNTBncDVnamZfMjAyNzEwMzFUMTkwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271031T230000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-10-31T18:00:00-05:00",
+      "end": "2027-10-31T19:00:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEwMzFUMjMwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271101T001500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-10-31T19:15:00-05:00",
+      "end": "2027-10-31T20:15:00-05:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzExMDFUMDAxNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271103T230000Z",
@@ -3793,16 +4273,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzExMDNUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271104T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-11-03T19:30:00-05:00",
-      "end": "2027-11-03T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzExMDRUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271107T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3821,6 +4291,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzExMDdUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271108T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-11-07T18:00:00-06:00",
+      "end": "2027-11-07T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzExMDhUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271108T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-11-07T19:15:00-06:00",
+      "end": "2027-11-07T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzExMDhUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271111T000000Z",
@@ -3853,16 +4343,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzExMTFUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271111T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-11-10T19:30:00-06:00",
-      "end": "2027-11-10T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzExMTFUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271114T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3881,6 +4361,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzExMTRUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271115T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-11-14T18:00:00-06:00",
+      "end": "2027-11-14T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzExMTVUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271115T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-11-14T19:15:00-06:00",
+      "end": "2027-11-14T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzExMTVUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271118T000000Z",
@@ -3913,16 +4413,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzExMThUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271118T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-11-17T19:30:00-06:00",
-      "end": "2027-11-17T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzExMThUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271121T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -3941,6 +4431,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzExMjFUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271122T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-11-21T18:00:00-06:00",
+      "end": "2027-11-21T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzExMjJUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271122T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-11-21T19:15:00-06:00",
+      "end": "2027-11-21T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzExMjJUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271125T000000Z",
@@ -3973,16 +4483,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzExMjVUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271125T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-11-24T19:30:00-06:00",
-      "end": "2027-11-24T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzExMjVUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271128T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -4001,6 +4501,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzExMjhUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271129T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-11-28T18:00:00-06:00",
+      "end": "2027-11-28T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzExMjlUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271129T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-11-28T19:15:00-06:00",
+      "end": "2027-11-28T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzExMjlUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271202T000000Z",
@@ -4033,16 +4553,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEyMDJUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271202T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-12-01T19:30:00-06:00",
-      "end": "2027-12-01T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEyMDJUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271205T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -4061,6 +4571,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEyMDVUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271206T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-12-05T18:00:00-06:00",
+      "end": "2027-12-05T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEyMDZUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271206T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-12-05T19:15:00-06:00",
+      "end": "2027-12-05T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEyMDZUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271209T000000Z",
@@ -4093,16 +4623,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEyMDlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271209T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-12-08T19:30:00-06:00",
-      "end": "2027-12-08T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEyMDlUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271212T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -4121,6 +4641,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEyMTJUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271213T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-12-12T18:00:00-06:00",
+      "end": "2027-12-12T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEyMTNUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271213T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-12-12T19:15:00-06:00",
+      "end": "2027-12-12T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEyMTNUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "1l2opn8ojekaqg8atadp4h3hbm_20271216T000000Z",
@@ -4153,16 +4693,6 @@
       "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNzEyMTZUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20271216T013000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2027-12-15T19:30:00-06:00",
-      "end": "2027-12-15T20:30:00-06:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNzEyMTZUMDEzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
       "id": "7k9kk07hhn1kieuhp4q2be1129_20271219T150000Z",
       "title": "Sunday School",
       "category": "worship",
@@ -4181,6 +4711,26 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=M2ZxYzFrN2FmZmsyZTE4aGNsNDFnc2hlbTNfMjAyNzEyMTlUMTYwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "t4ei4vvbl6qsch9ndspm7t2h3g_20271220T000000Z",
+      "title": "Choir Rehearsal",
+      "category": "music",
+      "start": "2027-12-19T18:00:00-06:00",
+      "end": "2027-12-19T19:00:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=dDRlaTR2dmJsNnFzY2g5bmRzcG03dDJoM2dfMjAyNzEyMjBUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
+    },
+    {
+      "id": "1ojd1sl78ova2lbtl295k3lb1o_20271220T011500Z",
+      "title": "Band Rehearsal",
+      "category": "music",
+      "start": "2027-12-19T19:15:00-06:00",
+      "end": "2027-12-19T20:15:00-06:00",
+      "location": "",
+      "description": "",
+      "htmlLink": "https://www.google.com/calendar/event?eid=MW9qZDFzbDc4b3ZhMmxidGwyOTVrM2xiMW9fMjAyNzEyMjBUMDExNTAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     }
   ]
 }
