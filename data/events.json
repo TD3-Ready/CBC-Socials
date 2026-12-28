@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T23:57:33Z",
-  "count": 418,
+  "updated": "2026-12-28T05:56:46Z",
+  "count": 415,
   "events": [
     {
       "id": "06gk56frercbej4f0kbgiohp5g",
@@ -11,36 +11,6 @@
       "location": "",
       "description": "",
       "htmlLink": "https://www.google.com/calendar/event?eid=MDZnazU2ZnJlcmNiZWo0ZjBrYmdpb2hwNWcgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
-    {
-      "id": "sb7o67rb4j9ldtvpe70qsqatgg",
-      "title": "Fall Festival",
-      "category": "other",
-      "start": "2026-10-28T18:00:00-05:00",
-      "end": "2026-10-28T20:00:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=c2I3bzY3cmI0ajlsZHR2cGU3MHFzcWF0Z2cgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
-    {
-      "id": "jnrcf45av0rav0le5mdur0tg6h_20261028T233000Z",
-      "title": "Wednesday Night Church",
-      "category": "other",
-      "start": "2026-10-28T18:30:00-05:00",
-      "end": "2026-10-28T19:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=am5yY2Y0NWF2MHJhdjBsZTVtZHVyMHRnNmhfMjAyNjEwMjhUMjMzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
-    {
-      "id": "0a4t2p7rfmljkpcv6daqgg7fsc_20261029T003000Z",
-      "title": "Choir Rehearsal",
-      "category": "music",
-      "start": "2026-10-28T19:30:00-05:00",
-      "end": "2026-10-28T20:30:00-05:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGE0dDJwN3JmbWxqa3BjdjZkYXFnZzdmc2NfMjAyNjEwMjlUMDAzMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
     },
     {
       "id": "443tib95c649br45bi50gp5gjf_20261031T190000Z",
