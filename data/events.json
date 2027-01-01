@@ -1,27 +1,7 @@
 {
-  "updated": "2027-01-01T00:39:39Z",
-  "count": 412,
+  "updated": "2027-01-01T07:40:49Z",
+  "count": 410,
   "events": [
-    {
-      "id": "0de5k1i261bchslrspadmkvg4e",
-      "title": "Daylight Savings Time Ends (fall back)",
-      "category": "other",
-      "start": "2026-11-01T00:00:00",
-      "end": "2026-11-02T00:00:00",
-      "location": "",
-      "description": "",
-      "htmlLink": "https://www.google.com/calendar/event?eid=MGRlNWsxaTI2MWJjaHNscnNwYWRta3ZnNGUgMTBlNGE0YzIyYzNmZTY1MTFkZGY1OGRmMWY4MjY1OTE5ZDg4M2I4ZmUzMTFkMTIyNjZjZDU1MDA4OTY1NzUzNUBn"
-    },
-    {
-      "id": "6gjisl019k72mufd95aebs8mm3_20261102T000000Z",
-      "title": "BBA Celebrate 250 Fall Revival",
-      "category": "other",
-      "start": "2026-11-01T18:00:00-06:00",
-      "end": "2026-11-01T20:00:00-06:00",
-      "location": "Four Points Baptist Church, 75 Maple St, Centreville, AL 35042, USA",
-      "description": "Kevin Blackwell Speaking",
-      "htmlLink": "https://www.google.com/calendar/event?eid=NmdqaXNsMDE5azcybXVmZDk1YWViczhtbTNfMjAyNjExMDJUMDAwMDAwWiAxMGU0YTRjMjJjM2ZlNjUxMWRkZjU4ZGYxZjgyNjU5MTlkODgzYjhmZTMxMWQxMjI2NmNkNTUwMDg5NjU3NTM1QGc"
-    },
     {
       "id": "6gjisl019k72mufd95aebs8mm3_20261103T000000Z",
       "title": "BBA Celebrate 250 Fall Revival",
